@@ -1,8 +1,8 @@
 # Ali Yabuz
 
-Systems Engineer & Security Researcher · Istanbul · [ali.yabuz@octotech.az](mailto:ali.yabuz@octotech.az)
+Software Developer & Security Researcher · Istanbul · [ali.yabuz@octotech.az](mailto:ali.yabuz@octotech.az)
 
-Working across OS internals, reverse engineering, product security, and self-hosted web infrastructure. Open to principal/staff engineering roles and security advisory.
+Working across OS internals, reverse engineering, product security, and self-hosted web infrastructure. Open to software, security advisory, and technical collaborations.
 
 ### Timeline
 
