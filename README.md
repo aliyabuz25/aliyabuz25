@@ -2,7 +2,7 @@
 
 # Ali Yabuz
 
-**Software Engineer · Security Researcher · Founder** — Istanbul
+**Systems Engineer · Security Researcher · Technical Author · Founder** — Istanbul
 
 <img src="https://skillicons.dev/icons?i=swift,ts,js,cpp,python,nodejs,react,postgres,redis,docker" />
 
@@ -10,11 +10,13 @@
 
 ---
 
-Engineer and founder focused on **systems engineering, security research, reverse engineering, and production web infrastructure**.
+Engineer, independent security researcher, and founder focused on **low-level OS internals, reverse engineering, product security, and self-hosted web infrastructure**.
 
+- **Apple Product Security:** Credited in Apple's Security Acknowledgements for **CVE-2024-0258** (`libxpc` / XPC sandbox escape affecting iOS, iPadOS, macOS, watchOS & tvOS).
+- **Ubisoft Security Research:** Responsible disclosure of a **CWE-114** process-control vulnerability in Ubisoft's macOS client infrastructure.
+- **Malware Analysis:** Earlier threat research and reverse engineering including the **AlixSpy** sample ([BleepingComputer](https://www.bleepingcomputer.com/news/security/the-week-in-ransomware-june-23rd-2017-a-fricken-1-million-dollar-ransom-payment/) · [Tripwire](https://www.tripwire.com/state-of-security/june-2017-the-month-in-ransomware)).
+- **Editorial & Technical Writing:** Author of technical essays, cybersecurity briefings, and a deep-dive guide on **Apple XPC architecture**; featured in interviews on OS security, reverse engineering, and AI security across [Technopat](https://www.technopat.net/2026/06/15/iphone-mac-etkileyen-acigi-turk-yazilimci-buldu/), ShiftDelete.Net, [ICT Media](https://ictmedia.com.tr/), and Indigo Dergisi.
 - **Open Source — [SSysAdmin](https://github.com/aliyabuz25/SSysAdmin):** Self-hosted, security-hardened Headless CMS & Admin Dashboard (React, TypeScript, Express, SQLite) with 1-command integration.
-- **Apple Product Security:** Credited for **CVE-2024-0258** (`libxpc` vulnerability affecting iOS & macOS) — covered by [Technopat](https://www.technopat.net/2026/06/15/iphone-mac-etkileyen-acigi-turk-yazilimci-buldu/) & [ICT Media](https://ictmedia.com.tr/).
-- **Malware & Reverse Engineering:** Earlier security research and malware analysis including the **AlixSpy** sample — covered by [BleepingComputer](https://www.bleepingcomputer.com/news/security/the-week-in-ransomware-june-23rd-2017-a-fricken-1-million-dollar-ransom-payment/) & [Tripwire](https://www.tripwire.com/state-of-security/june-2017-the-month-in-ransomware).
 - **Ventures:** Founded **HubMSG** (WhatsApp business automation platform, sunset) and **RedWhaleGames** (indie studio behind **Cinnet:I**, shipped on Steam in 2021).
 
 ---
