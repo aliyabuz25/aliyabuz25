@@ -11,7 +11,7 @@ Working across OS internals, reverse engineering, product security, and self-hos
 - **2021 (Age 21)** — Founded **RedWhaleGames**; shipped **Cinnet:I** on Steam.
 - **2022–2023 (Age 22–23)** — Founded **HubMSG** (business messaging platform, sunset); graduated from **Yeditepe University**.
 - **2024 (Age 24)** — Credited by **Apple Product Security** for **CVE-2024-0258** (`libxpc` / Mach IPC across iOS, iPadOS, macOS, watchOS, tvOS).
-- **2025–2026 (Age 25–26)** — Disclosed **Ubisoft macOS CWE-114**; columnist at [İndigo Dergisi](https://indigodergisi.com/author/ali-yabuz/); created **[SSysAdmin](https://github.com/aliyabuz25/SSysAdmin)**.
+- **2025–2026 (Age 25–26)** — Disclosed **Ubisoft macOS CWE-114**; columnist at [İndigo Dergisi](https://indigodergisi.com/author/ali-yabuz/); created **[SysAdmin](https://github.com/aliyabuz25/SysAdmin)**.
 
 ### Stack
 
